@@ -7,7 +7,7 @@
 ## Nastavení základních filtrů
 ## Nastavení filtru Obchodník
 ## Nastavení filtru Vedoucí dílny
-## Nastavení filtru Manažer
+## Nastavení filtru Manažer[test](https://github.com/zuzanaslam/Provozni-denik/wiki/test2)
 ## Nastavení filtru Administrativa
 ## Nastavení filtru Tiskař
 ## Nastavení filtru Grafiky
